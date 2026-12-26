@@ -17,4 +17,8 @@ for (const dir of ['flags', 'shapes']) {
     assert.doesNotMatch(svg, /NaN|Infinity|undefined/, `${dir}/${file}`);
   }
 }
-console.log(`OK: ${countries.length} countries, flags and shapes`);
+const world = fs.readFileSync(path.join(root, 'world.svg'), 'utf8');
+const ids = [...world.matchAll(/<path id="([a-z]{2})" d="M[^"]+"/g)].map((m) => `${m[1]}.svg`);
+assert.deepEqual(ids.sort(), expected, 'world.svg');
+assert.doesNotMatch(world, /NaN|Infinity|undefined/, 'world.svg');
+console.log(`OK: ${countries.length} countries, flags, shapes and world map`);

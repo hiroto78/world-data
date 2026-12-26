@@ -1,5 +1,5 @@
-// Regenerates countries.json, flags/, shapes/ and LICENSES/ from the pinned
-// npm packages. Put manual corrections in this file: outputs are overwritten.
+// Regenerates countries.json, world.svg, flags/, shapes/ and LICENSES/ from
+// the pinned npm packages. Put manual corrections in this file: outputs are overwritten.
 import fs from 'node:fs';
 import path from 'node:path';
 import { feature } from 'topojson-client';
@@ -10,6 +10,9 @@ const out = (...p) => path.join(root, ...p);
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));
 
 const SIZE = 1000; // longest side of a shape, in SVG units
+const WORLD_WIDTH = 2000;
+const TINY = 5; // world map: countries smaller than this become a dot
+const DOT = 3; // radius of that dot
 const RAD = Math.PI / 180;
 
 const toVector = ([lon, lat]) => [
@@ -91,6 +94,72 @@ function shapeSvg(code, geometry) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}"><path fill="currentColor" fill-rule="evenodd" d="${d}"/></svg>\n`;
 }
 
+// Equal Earth projection (Savric, Patterson and Jenny, 2018).
+function equalEarth([lon, lat]) {
+  const [a1, a2, a3, a4] = [1.340264, -0.081106, 0.000893, 0.003796];
+  const m = Math.sqrt(3) / 2;
+  const t = Math.asin(m * Math.sin(lat * RAD));
+  const t2 = t * t;
+  const t6 = t2 ** 3;
+  return [
+    (lon * RAD * Math.cos(t)) / (m * (a1 + 3 * a2 * t2 + t6 * (7 * a3 + 9 * a4 * t2))),
+    -t * (a1 + a2 * t2 + t6 * (a3 + a4 * t2)),
+  ];
+}
+
+function worldSvg(items) {
+  const [halfWidth] = equalEarth([180, 0]);
+  const halfHeight = -equalEarth([0, 90])[1];
+  const scale = WORLD_WIDTH / (2 * halfWidth);
+  // Snapping to a shared grid shrinks the file and keeps borders aligned.
+  const round = (n) => Math.round(n * 5) / 5;
+
+  const areas = [];
+  const dots = []; // drawn last, so that neighbors do not cover them
+  for (const { code, name, geometry } of items) {
+    const polygons =
+      geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
+    let d = '';
+    let largest = { extent: -1 };
+    for (const polygon of polygons) {
+      polygon.forEach((ring, i) => {
+        const raw = ring.map(equalEarth).map(([x, y]) => [
+          (x + halfWidth) * scale,
+          (y + halfHeight) * scale,
+        ]);
+        if (i === 0) {
+          const xs = raw.map((p) => p[0]);
+          const ys = raw.map((p) => p[1]);
+          const [x1, x2] = [Math.min(...xs), Math.max(...xs)];
+          const [y1, y2] = [Math.min(...ys), Math.max(...ys)];
+          const extent = Math.max(x2 - x1, y2 - y1);
+          if (extent > largest.extent) {
+            largest = { extent, x: round((x1 + x2) / 2), y: round((y1 + y2) / 2) };
+          }
+        }
+        const points = raw
+          .map(([x, y]) => `${round(x)} ${round(y)}`)
+          .filter((p, j, all) => p !== all[j - 1]);
+        if (points[0] === points.at(-1)) points.pop();
+        if (points.length >= 3) d += `M${points.join('L')}Z`;
+      });
+    }
+    // Tiny countries get a dot, so that highlighting them is visible.
+    const isDot = largest.extent < TINY;
+    if (isDot) {
+      const { x, y } = largest;
+      d = `M${round(x - DOT)} ${y}a${DOT} ${DOT} 0 1 0 ${2 * DOT} 0a${DOT} ${DOT} 0 1 0 ${-2 * DOT} 0Z`;
+    }
+    const title = name.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+    (isDot ? dots : areas).push(
+      `<path id="${code}" d="${d}"><title>${title}</title></path>`,
+    );
+  }
+
+  const height = round(2 * halfHeight * scale);
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WORLD_WIDTH} ${height}" fill="#d5d9de" fill-rule="evenodd" stroke="#fff" stroke-width="0.5" stroke-linejoin="round">\n${[...areas, ...dots].join('\n')}\n</svg>\n`;
+}
+
 const naturalEarth = readJson(pkg('world-atlas', 'countries-10m.json'));
 const kosovo = feature(naturalEarth, naturalEarth.objects.countries).features.find(
   (f) => f.properties.name === 'Kosovo',
@@ -140,6 +209,12 @@ for (const { code, _source } of countries) {
 fs.writeFileSync(
   out('countries.json'),
   JSON.stringify(countries.map(({ _source, ...c }) => c), null, 2) + '\n',
+);
+fs.writeFileSync(
+  out('world.svg'),
+  worldSvg(
+    countries.map((c) => ({ code: c.code, name: c.name, geometry: geometryFor(c._source) })),
+  ),
 );
 for (const name of ['world-countries', 'flag-icons', 'world-atlas']) {
   fs.copyFileSync(pkg(name, 'LICENSE'), out('LICENSES', `${name}.txt`));
