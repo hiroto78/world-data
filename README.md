@@ -7,7 +7,7 @@ stored locally so that nothing depends on an external service at runtime.
 
 | Path | Contents |
 |---|---|
-| `countries.json` | Names, ISO codes, capital, region, coordinates, area, borders |
+| `countries.json` | English and Japanese names, ISO codes, capital, region, coordinates, area, borders |
 | `flags/<code>.svg` | Flag, 4:3 |
 | `shapes/<code>.svg` | Country outline, longest side 1000 units, `fill="currentColor"` |
 | `world.svg` | World map with one `<path id="<code>">` per country |
@@ -15,6 +15,9 @@ stored locally so that nothing depends on an external service at runtime.
 
 `<code>` is the lowercase ISO 3166-1 alpha-2 code (`jp`), available as `code`
 in `countries.json`. Kosovo uses the unofficial code `xk`.
+
+English names are in `name` and `officialName`, Japanese names in `nameJa` and
+`officialNameJa`.
 
 Use `independent` or `unMember` to leave out territories.
 

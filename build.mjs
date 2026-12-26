@@ -174,7 +174,13 @@ function geometryFor(country) {
 
 // Fixes for errors or outdated values in world-countries 5.1.0.
 const CORRECTIONS = {
+  AE: { nameJa: 'アラブ首長国連邦' }, // was the abbreviation "UAE"
+  FJ: { officialNameJa: 'フィジー共和国' }, // was the name used before 2009
   GQ: { capital: ['Ciudad de la Paz'] }, // capital moved in January 2026
+  // Common and official names were swapped.
+  KN: { nameJa: 'セントキッツ・ネービス', officialNameJa: 'セントキッツ・ネーヴィス連邦' },
+  KP: { officialNameJa: '朝鮮民主主義人民共和国' }, // was the common name
+  TW: { nameJa: '台湾', officialNameJa: '中華民国' }, // swapped, as for KN
   VA: { unMember: false }, // observer state, not a member
 };
 
@@ -191,6 +197,8 @@ const countries = readJson(pkg('world-countries', 'countries.json'))
     numeric: c.ccn3,
     name: c.name.common,
     officialName: c.name.official,
+    nameJa: c.translations.jpn.common,
+    officialNameJa: c.translations.jpn.official,
     capital: c.capital ?? [],
     region: c.region,
     subregion: c.subregion,

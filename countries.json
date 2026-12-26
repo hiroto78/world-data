@@ -6,6 +6,8 @@
     "numeric": "020",
     "name": "Andorra",
     "officialName": "Principality of Andorra",
+    "nameJa": "アンドラ",
+    "officialNameJa": "アンドラ公国",
     "capital": [
       "Andorra la Vella"
     ],
@@ -31,6 +33,8 @@
     "numeric": "784",
     "name": "United Arab Emirates",
     "officialName": "United Arab Emirates",
+    "nameJa": "アラブ首長国連邦",
+    "officialNameJa": "アラブ首長国連邦",
     "capital": [
       "Abu Dhabi"
     ],
@@ -56,6 +60,8 @@
     "numeric": "004",
     "name": "Afghanistan",
     "officialName": "Islamic Republic of Afghanistan",
+    "nameJa": "アフガニスタン",
+    "officialNameJa": "アフガニスタン・イスラム共和国",
     "capital": [
       "Kabul"
     ],
@@ -85,6 +91,8 @@
     "numeric": "028",
     "name": "Antigua and Barbuda",
     "officialName": "Antigua and Barbuda",
+    "nameJa": "アンティグア・バーブーダ",
+    "officialNameJa": "アンティグア・バーブーダ",
     "capital": [
       "Saint John's"
     ],
@@ -107,6 +115,8 @@
     "numeric": "660",
     "name": "Anguilla",
     "officialName": "Anguilla",
+    "nameJa": "アンギラ",
+    "officialNameJa": "アンギラ",
     "capital": [
       "The Valley"
     ],
@@ -129,6 +139,8 @@
     "numeric": "008",
     "name": "Albania",
     "officialName": "Republic of Albania",
+    "nameJa": "アルバニア",
+    "officialNameJa": "アルバニア共和国",
     "capital": [
       "Tirana"
     ],
@@ -156,6 +168,8 @@
     "numeric": "051",
     "name": "Armenia",
     "officialName": "Republic of Armenia",
+    "nameJa": "アルメニア",
+    "officialNameJa": "アルメニア共和国",
     "capital": [
       "Yerevan"
     ],
@@ -183,6 +197,8 @@
     "numeric": "024",
     "name": "Angola",
     "officialName": "Republic of Angola",
+    "nameJa": "アンゴラ",
+    "officialNameJa": "アンゴラ共和国",
     "capital": [
       "Luanda"
     ],
@@ -210,6 +226,8 @@
     "numeric": "010",
     "name": "Antarctica",
     "officialName": "Antarctica",
+    "nameJa": "南極大陸",
+    "officialNameJa": "南極",
     "capital": [],
     "region": "Antarctic",
     "subregion": "",
@@ -230,6 +248,8 @@
     "numeric": "032",
     "name": "Argentina",
     "officialName": "Argentine Republic",
+    "nameJa": "アルゼンチン",
+    "officialNameJa": "アルゼンチン共和国",
     "capital": [
       "Buenos Aires"
     ],
@@ -258,6 +278,8 @@
     "numeric": "016",
     "name": "American Samoa",
     "officialName": "American Samoa",
+    "nameJa": "アメリカ領サモア",
+    "officialNameJa": "米領サモア",
     "capital": [
       "Pago Pago"
     ],
@@ -280,6 +302,8 @@
     "numeric": "040",
     "name": "Austria",
     "officialName": "Republic of Austria",
+    "nameJa": "オーストリア",
+    "officialNameJa": "オーストリア共和国",
     "capital": [
       "Vienna"
     ],
@@ -311,6 +335,8 @@
     "numeric": "036",
     "name": "Australia",
     "officialName": "Commonwealth of Australia",
+    "nameJa": "オーストラリア",
+    "officialNameJa": "オーストラリア連邦",
     "capital": [
       "Canberra"
     ],
@@ -333,6 +359,8 @@
     "numeric": "533",
     "name": "Aruba",
     "officialName": "Aruba",
+    "nameJa": "アルバ",
+    "officialNameJa": "アルバ",
     "capital": [
       "Oranjestad"
     ],
@@ -355,6 +383,8 @@
     "numeric": "248",
     "name": "Åland Islands",
     "officialName": "Åland Islands",
+    "nameJa": "オーランド",
+    "officialNameJa": "オーランド諸島",
     "capital": [
       "Mariehamn"
     ],
@@ -377,6 +407,8 @@
     "numeric": "031",
     "name": "Azerbaijan",
     "officialName": "Republic of Azerbaijan",
+    "nameJa": "アゼルバイジャン",
+    "officialNameJa": "アゼルバイジャン共和国",
     "capital": [
       "Baku"
     ],
@@ -405,6 +437,8 @@
     "numeric": "070",
     "name": "Bosnia and Herzegovina",
     "officialName": "Bosnia and Herzegovina",
+    "nameJa": "ボスニア・ヘルツェゴビナ",
+    "officialNameJa": "ボスニア・ヘルツェゴビナ",
     "capital": [
       "Sarajevo"
     ],
@@ -431,6 +465,8 @@
     "numeric": "052",
     "name": "Barbados",
     "officialName": "Barbados",
+    "nameJa": "バルバドス",
+    "officialNameJa": "バルバドス",
     "capital": [
       "Bridgetown"
     ],
@@ -453,6 +489,8 @@
     "numeric": "050",
     "name": "Bangladesh",
     "officialName": "People's Republic of Bangladesh",
+    "nameJa": "バングラデシュ",
+    "officialNameJa": "バングラデシュ人民共和国",
     "capital": [
       "Dhaka"
     ],
@@ -478,6 +516,8 @@
     "numeric": "056",
     "name": "Belgium",
     "officialName": "Kingdom of Belgium",
+    "nameJa": "ベルギー",
+    "officialNameJa": "ベルギー王国",
     "capital": [
       "Brussels"
     ],
@@ -505,6 +545,8 @@
     "numeric": "854",
     "name": "Burkina Faso",
     "officialName": "Burkina Faso",
+    "nameJa": "ブルキナファソ",
+    "officialNameJa": "ブルキナファソ",
     "capital": [
       "Ouagadougou"
     ],
@@ -534,6 +576,8 @@
     "numeric": "100",
     "name": "Bulgaria",
     "officialName": "Republic of Bulgaria",
+    "nameJa": "ブルガリア",
+    "officialNameJa": "ブルガリア共和国",
     "capital": [
       "Sofia"
     ],
@@ -562,6 +606,8 @@
     "numeric": "048",
     "name": "Bahrain",
     "officialName": "Kingdom of Bahrain",
+    "nameJa": "バーレーン",
+    "officialNameJa": "バーレーン王国",
     "capital": [
       "Manama"
     ],
@@ -584,6 +630,8 @@
     "numeric": "108",
     "name": "Burundi",
     "officialName": "Republic of Burundi",
+    "nameJa": "ブルンジ",
+    "officialNameJa": "ブルンジ共和国",
     "capital": [
       "Gitega"
     ],
@@ -610,6 +658,8 @@
     "numeric": "204",
     "name": "Benin",
     "officialName": "Republic of Benin",
+    "nameJa": "ベナン",
+    "officialNameJa": "ベナン共和国",
     "capital": [
       "Porto-Novo"
     ],
@@ -637,6 +687,8 @@
     "numeric": "652",
     "name": "Saint Barthélemy",
     "officialName": "Collectivity of Saint Barthélemy",
+    "nameJa": "サン・バルテルミー島",
+    "officialNameJa": "サンバルテルミー",
     "capital": [
       "Gustavia"
     ],
@@ -659,6 +711,8 @@
     "numeric": "060",
     "name": "Bermuda",
     "officialName": "Bermuda",
+    "nameJa": "バミューダ",
+    "officialNameJa": "バミューダ諸島",
     "capital": [
       "Hamilton"
     ],
@@ -681,6 +735,8 @@
     "numeric": "096",
     "name": "Brunei",
     "officialName": "Nation of Brunei, Abode of Peace",
+    "nameJa": "ブルネイ",
+    "officialNameJa": "ブルネイ・ダルサラーム国",
     "capital": [
       "Bandar Seri Begawan"
     ],
@@ -705,6 +761,8 @@
     "numeric": "068",
     "name": "Bolivia",
     "officialName": "Plurinational State of Bolivia",
+    "nameJa": "ボリビア",
+    "officialNameJa": "ボリビア多民族国",
     "capital": [
       "Sucre"
     ],
@@ -733,6 +791,8 @@
     "numeric": "535",
     "name": "Caribbean Netherlands",
     "officialName": "Bonaire, Sint Eustatius and Saba",
+    "nameJa": "BES諸島",
+    "officialNameJa": "オランダカリブ領域",
     "capital": [
       "Kralendijk",
       "Oranjestad",
@@ -757,6 +817,8 @@
     "numeric": "076",
     "name": "Brazil",
     "officialName": "Federative Republic of Brazil",
+    "nameJa": "ブラジル",
+    "officialNameJa": "ブラジル連邦共和国",
     "capital": [
       "Brasília"
     ],
@@ -790,6 +852,8 @@
     "numeric": "044",
     "name": "Bahamas",
     "officialName": "Commonwealth of the Bahamas",
+    "nameJa": "バハマ",
+    "officialNameJa": "バハマ国",
     "capital": [
       "Nassau"
     ],
@@ -812,6 +876,8 @@
     "numeric": "064",
     "name": "Bhutan",
     "officialName": "Kingdom of Bhutan",
+    "nameJa": "ブータン",
+    "officialNameJa": "ブータン王国",
     "capital": [
       "Thimphu"
     ],
@@ -837,6 +903,8 @@
     "numeric": "074",
     "name": "Bouvet Island",
     "officialName": "Bouvet Island",
+    "nameJa": "ブーベ島",
+    "officialNameJa": "ブーベ島",
     "capital": [],
     "region": "Antarctic",
     "subregion": "",
@@ -857,6 +925,8 @@
     "numeric": "072",
     "name": "Botswana",
     "officialName": "Republic of Botswana",
+    "nameJa": "ボツワナ",
+    "officialNameJa": "ボツワナ共和国",
     "capital": [
       "Gaborone"
     ],
@@ -884,6 +954,8 @@
     "numeric": "112",
     "name": "Belarus",
     "officialName": "Republic of Belarus",
+    "nameJa": "ベラルーシ",
+    "officialNameJa": "ベラルーシ共和国",
     "capital": [
       "Minsk"
     ],
@@ -912,6 +984,8 @@
     "numeric": "084",
     "name": "Belize",
     "officialName": "Belize",
+    "nameJa": "ベリーズ",
+    "officialNameJa": "ベリーズ",
     "capital": [
       "Belmopan"
     ],
@@ -937,6 +1011,8 @@
     "numeric": "124",
     "name": "Canada",
     "officialName": "Canada",
+    "nameJa": "カナダ",
+    "officialNameJa": "カナダ",
     "capital": [
       "Ottawa"
     ],
@@ -961,6 +1037,8 @@
     "numeric": "166",
     "name": "Cocos (Keeling) Islands",
     "officialName": "Territory of the Cocos (Keeling) Islands",
+    "nameJa": "ココス諸島",
+    "officialNameJa": "ココス諸島",
     "capital": [
       "West Island"
     ],
@@ -983,6 +1061,8 @@
     "numeric": "180",
     "name": "DR Congo",
     "officialName": "Democratic Republic of the Congo",
+    "nameJa": "コンゴ民主共和国",
+    "officialNameJa": "コンゴ民主共和国",
     "capital": [
       "Kinshasa"
     ],
@@ -1015,6 +1095,8 @@
     "numeric": "140",
     "name": "Central African Republic",
     "officialName": "Central African Republic",
+    "nameJa": "中央アフリカ",
+    "officialNameJa": "中央アフリカ共和国",
     "capital": [
       "Bangui"
     ],
@@ -1044,6 +1126,8 @@
     "numeric": "178",
     "name": "Republic of the Congo",
     "officialName": "Republic of the Congo",
+    "nameJa": "コンゴ共和国",
+    "officialNameJa": "コンゴ共和国",
     "capital": [
       "Brazzaville"
     ],
@@ -1072,6 +1156,8 @@
     "numeric": "756",
     "name": "Switzerland",
     "officialName": "Swiss Confederation",
+    "nameJa": "スイス",
+    "officialNameJa": "スイス連邦",
     "capital": [
       "Bern"
     ],
@@ -1100,6 +1186,8 @@
     "numeric": "384",
     "name": "Ivory Coast",
     "officialName": "Republic of Côte d'Ivoire",
+    "nameJa": "コートジボワール",
+    "officialNameJa": "コートジボワール共和国",
     "capital": [
       "Yamoussoukro"
     ],
@@ -1128,6 +1216,8 @@
     "numeric": "184",
     "name": "Cook Islands",
     "officialName": "Cook Islands",
+    "nameJa": "クック諸島",
+    "officialNameJa": "クック諸島",
     "capital": [
       "Avarua"
     ],
@@ -1150,6 +1240,8 @@
     "numeric": "152",
     "name": "Chile",
     "officialName": "Republic of Chile",
+    "nameJa": "チリ",
+    "officialNameJa": "チリ共和国",
     "capital": [
       "Santiago"
     ],
@@ -1176,6 +1268,8 @@
     "numeric": "120",
     "name": "Cameroon",
     "officialName": "Republic of Cameroon",
+    "nameJa": "カメルーン",
+    "officialNameJa": "カメルーン共和国",
     "capital": [
       "Yaoundé"
     ],
@@ -1205,6 +1299,8 @@
     "numeric": "156",
     "name": "China",
     "officialName": "People's Republic of China",
+    "nameJa": "中国",
+    "officialNameJa": "中華人民共和国",
     "capital": [
       "Beijing"
     ],
@@ -1244,6 +1340,8 @@
     "numeric": "170",
     "name": "Colombia",
     "officialName": "Republic of Colombia",
+    "nameJa": "コロンビア",
+    "officialNameJa": "コロンビア共和国",
     "capital": [
       "Bogotá"
     ],
@@ -1272,6 +1370,8 @@
     "numeric": "188",
     "name": "Costa Rica",
     "officialName": "Republic of Costa Rica",
+    "nameJa": "コスタリカ",
+    "officialNameJa": "コスタリカ共和国",
     "capital": [
       "San José"
     ],
@@ -1297,6 +1397,8 @@
     "numeric": "192",
     "name": "Cuba",
     "officialName": "Republic of Cuba",
+    "nameJa": "キューバ",
+    "officialNameJa": "キューバ共和国",
     "capital": [
       "Havana"
     ],
@@ -1319,6 +1421,8 @@
     "numeric": "132",
     "name": "Cape Verde",
     "officialName": "Republic of Cabo Verde",
+    "nameJa": "カーボベルデ",
+    "officialNameJa": "カーボベルデ共和国",
     "capital": [
       "Praia"
     ],
@@ -1341,6 +1445,8 @@
     "numeric": "531",
     "name": "Curaçao",
     "officialName": "Country of Curaçao",
+    "nameJa": "キュラソー",
+    "officialNameJa": "キュラソー",
     "capital": [
       "Willemstad"
     ],
@@ -1363,6 +1469,8 @@
     "numeric": "162",
     "name": "Christmas Island",
     "officialName": "Territory of Christmas Island",
+    "nameJa": "クリスマス島",
+    "officialNameJa": "クリスマス島",
     "capital": [
       "Flying Fish Cove"
     ],
@@ -1385,6 +1493,8 @@
     "numeric": "196",
     "name": "Cyprus",
     "officialName": "Republic of Cyprus",
+    "nameJa": "キプロス",
+    "officialNameJa": "キプロス共和国",
     "capital": [
       "Nicosia"
     ],
@@ -1407,6 +1517,8 @@
     "numeric": "203",
     "name": "Czechia",
     "officialName": "Czech Republic",
+    "nameJa": "チェコ",
+    "officialNameJa": "チェコ共和国",
     "capital": [
       "Prague"
     ],
@@ -1434,6 +1546,8 @@
     "numeric": "276",
     "name": "Germany",
     "officialName": "Federal Republic of Germany",
+    "nameJa": "ドイツ",
+    "officialNameJa": "ドイツ連邦共和国",
     "capital": [
       "Berlin"
     ],
@@ -1466,6 +1580,8 @@
     "numeric": "262",
     "name": "Djibouti",
     "officialName": "Republic of Djibouti",
+    "nameJa": "ジブチ",
+    "officialNameJa": "ジブチ共和国",
     "capital": [
       "Djibouti"
     ],
@@ -1492,6 +1608,8 @@
     "numeric": "208",
     "name": "Denmark",
     "officialName": "Kingdom of Denmark",
+    "nameJa": "デンマーク",
+    "officialNameJa": "デンマーク王国",
     "capital": [
       "Copenhagen"
     ],
@@ -1516,6 +1634,8 @@
     "numeric": "212",
     "name": "Dominica",
     "officialName": "Commonwealth of Dominica",
+    "nameJa": "ドミニカ国",
+    "officialNameJa": "ドミニカ国",
     "capital": [
       "Roseau"
     ],
@@ -1538,6 +1658,8 @@
     "numeric": "214",
     "name": "Dominican Republic",
     "officialName": "Dominican Republic",
+    "nameJa": "ドミニカ共和国",
+    "officialNameJa": "ドミニカ共和国",
     "capital": [
       "Santo Domingo"
     ],
@@ -1562,6 +1684,8 @@
     "numeric": "012",
     "name": "Algeria",
     "officialName": "People's Democratic Republic of Algeria",
+    "nameJa": "アルジェリア",
+    "officialNameJa": "アルジェリア人民民主共和国",
     "capital": [
       "Algiers"
     ],
@@ -1592,6 +1716,8 @@
     "numeric": "218",
     "name": "Ecuador",
     "officialName": "Republic of Ecuador",
+    "nameJa": "エクアドル",
+    "officialNameJa": "エクアドル共和国",
     "capital": [
       "Quito"
     ],
@@ -1617,6 +1743,8 @@
     "numeric": "233",
     "name": "Estonia",
     "officialName": "Republic of Estonia",
+    "nameJa": "エストニア",
+    "officialNameJa": "エストニア共和国",
     "capital": [
       "Tallinn"
     ],
@@ -1642,6 +1770,8 @@
     "numeric": "818",
     "name": "Egypt",
     "officialName": "Arab Republic of Egypt",
+    "nameJa": "エジプト",
+    "officialNameJa": "エジプト・アラブ共和国",
     "capital": [
       "Cairo"
     ],
@@ -1669,6 +1799,8 @@
     "numeric": "732",
     "name": "Western Sahara",
     "officialName": "Sahrawi Arab Democratic Republic",
+    "nameJa": "西サハラ",
+    "officialNameJa": "西サハラ",
     "capital": [
       "El Aaiún"
     ],
@@ -1695,6 +1827,8 @@
     "numeric": "232",
     "name": "Eritrea",
     "officialName": "State of Eritrea",
+    "nameJa": "エリトリア",
+    "officialNameJa": "エリトリア国",
     "capital": [
       "Asmara"
     ],
@@ -1721,6 +1855,8 @@
     "numeric": "724",
     "name": "Spain",
     "officialName": "Kingdom of Spain",
+    "nameJa": "スペイン",
+    "officialNameJa": "スペイン",
     "capital": [
       "Madrid"
     ],
@@ -1749,6 +1885,8 @@
     "numeric": "231",
     "name": "Ethiopia",
     "officialName": "Federal Democratic Republic of Ethiopia",
+    "nameJa": "エチオピア",
+    "officialNameJa": "エチオピア連邦民主共和国",
     "capital": [
       "Addis Ababa"
     ],
@@ -1778,6 +1916,8 @@
     "numeric": "246",
     "name": "Finland",
     "officialName": "Republic of Finland",
+    "nameJa": "フィンランド",
+    "officialNameJa": "フィンランド共和国",
     "capital": [
       "Helsinki"
     ],
@@ -1804,6 +1944,8 @@
     "numeric": "242",
     "name": "Fiji",
     "officialName": "Republic of Fiji",
+    "nameJa": "フィジー",
+    "officialNameJa": "フィジー共和国",
     "capital": [
       "Suva"
     ],
@@ -1826,6 +1968,8 @@
     "numeric": "238",
     "name": "Falkland Islands",
     "officialName": "Falkland Islands",
+    "nameJa": "フォークランド諸島",
+    "officialNameJa": "フォークランド（マルビナス）諸島",
     "capital": [
       "Stanley"
     ],
@@ -1848,6 +1992,8 @@
     "numeric": "583",
     "name": "Micronesia",
     "officialName": "Federated States of Micronesia",
+    "nameJa": "ミクロネシア",
+    "officialNameJa": "ミクロネシア連邦",
     "capital": [
       "Palikir"
     ],
@@ -1870,6 +2016,8 @@
     "numeric": "234",
     "name": "Faroe Islands",
     "officialName": "Faroe Islands",
+    "nameJa": "フェロー諸島",
+    "officialNameJa": "フェロー諸島",
     "capital": [
       "Tórshavn"
     ],
@@ -1892,6 +2040,8 @@
     "numeric": "250",
     "name": "France",
     "officialName": "French Republic",
+    "nameJa": "フランス",
+    "officialNameJa": "フランス共和国",
     "capital": [
       "Paris"
     ],
@@ -1923,6 +2073,8 @@
     "numeric": "266",
     "name": "Gabon",
     "officialName": "Gabonese Republic",
+    "nameJa": "ガボン",
+    "officialNameJa": "ガボン共和国",
     "capital": [
       "Libreville"
     ],
@@ -1949,6 +2101,8 @@
     "numeric": "826",
     "name": "United Kingdom",
     "officialName": "United Kingdom of Great Britain and Northern Ireland",
+    "nameJa": "イギリス",
+    "officialNameJa": "グレートブリテン及び北アイルランド連合王国",
     "capital": [
       "London"
     ],
@@ -1973,6 +2127,8 @@
     "numeric": "308",
     "name": "Grenada",
     "officialName": "Grenada",
+    "nameJa": "グレナダ",
+    "officialNameJa": "グレナダ",
     "capital": [
       "St. George's"
     ],
@@ -1995,6 +2151,8 @@
     "numeric": "268",
     "name": "Georgia",
     "officialName": "Georgia",
+    "nameJa": "ジョージア",
+    "officialNameJa": "ジョージア",
     "capital": [
       "Tbilisi"
     ],
@@ -2022,6 +2180,8 @@
     "numeric": "254",
     "name": "French Guiana",
     "officialName": "Guiana",
+    "nameJa": "フランス領ギアナ",
+    "officialNameJa": "フランス領ギアナ",
     "capital": [
       "Cayenne"
     ],
@@ -2047,6 +2207,8 @@
     "numeric": "831",
     "name": "Guernsey",
     "officialName": "Bailiwick of Guernsey",
+    "nameJa": "ガーンジー",
+    "officialNameJa": "ガーンジー島",
     "capital": [
       "St. Peter Port"
     ],
@@ -2069,6 +2231,8 @@
     "numeric": "288",
     "name": "Ghana",
     "officialName": "Republic of Ghana",
+    "nameJa": "ガーナ",
+    "officialNameJa": "ガーナ共和国",
     "capital": [
       "Accra"
     ],
@@ -2095,6 +2259,8 @@
     "numeric": "292",
     "name": "Gibraltar",
     "officialName": "Gibraltar",
+    "nameJa": "ジブラルタル",
+    "officialNameJa": "ジブラルタル",
     "capital": [
       "Gibraltar"
     ],
@@ -2119,6 +2285,8 @@
     "numeric": "304",
     "name": "Greenland",
     "officialName": "Greenland",
+    "nameJa": "グリーンランド",
+    "officialNameJa": "グリーンランド",
     "capital": [
       "Nuuk"
     ],
@@ -2141,6 +2309,8 @@
     "numeric": "270",
     "name": "Gambia",
     "officialName": "Republic of the Gambia",
+    "nameJa": "ガンビア",
+    "officialNameJa": "ガンビア共和国",
     "capital": [
       "Banjul"
     ],
@@ -2165,6 +2335,8 @@
     "numeric": "324",
     "name": "Guinea",
     "officialName": "Republic of Guinea",
+    "nameJa": "ギニア",
+    "officialNameJa": "ギニア共和国",
     "capital": [
       "Conakry"
     ],
@@ -2194,6 +2366,8 @@
     "numeric": "312",
     "name": "Guadeloupe",
     "officialName": "Guadeloupe",
+    "nameJa": "グアドループ",
+    "officialNameJa": "グアドループ島",
     "capital": [
       "Basse-Terre"
     ],
@@ -2216,6 +2390,8 @@
     "numeric": "226",
     "name": "Equatorial Guinea",
     "officialName": "Republic of Equatorial Guinea",
+    "nameJa": "赤道ギニア",
+    "officialNameJa": "赤道ギニア共和国",
     "capital": [
       "Ciudad de la Paz"
     ],
@@ -2241,6 +2417,8 @@
     "numeric": "300",
     "name": "Greece",
     "officialName": "Hellenic Republic",
+    "nameJa": "ギリシャ",
+    "officialNameJa": "ギリシャ共和国",
     "capital": [
       "Athens"
     ],
@@ -2268,6 +2446,8 @@
     "numeric": "239",
     "name": "South Georgia",
     "officialName": "South Georgia and the South Sandwich Islands",
+    "nameJa": "サウスジョージア・サウスサンドウィッチ諸島",
+    "officialNameJa": "南ジョージア島・南サンドイッチ諸島",
     "capital": [
       "King Edward Point"
     ],
@@ -2290,6 +2470,8 @@
     "numeric": "320",
     "name": "Guatemala",
     "officialName": "Republic of Guatemala",
+    "nameJa": "グアテマラ",
+    "officialNameJa": "グアテマラ共和国",
     "capital": [
       "Guatemala City"
     ],
@@ -2317,6 +2499,8 @@
     "numeric": "316",
     "name": "Guam",
     "officialName": "Guam",
+    "nameJa": "グアム",
+    "officialNameJa": "グアム",
     "capital": [
       "Hagåtña"
     ],
@@ -2339,6 +2523,8 @@
     "numeric": "624",
     "name": "Guinea-Bissau",
     "officialName": "Republic of Guinea-Bissau",
+    "nameJa": "ギニアビサウ",
+    "officialNameJa": "ギニアビサウ共和国",
     "capital": [
       "Bissau"
     ],
@@ -2364,6 +2550,8 @@
     "numeric": "328",
     "name": "Guyana",
     "officialName": "Co-operative Republic of Guyana",
+    "nameJa": "ガイアナ",
+    "officialNameJa": "ガイアナ共和国",
     "capital": [
       "Georgetown"
     ],
@@ -2390,6 +2578,8 @@
     "numeric": "344",
     "name": "Hong Kong",
     "officialName": "Hong Kong Special Administrative Region of the People's Republic of China",
+    "nameJa": "香港",
+    "officialNameJa": "香港特別行政区",
     "capital": [
       "City of Victoria"
     ],
@@ -2414,6 +2604,8 @@
     "numeric": "334",
     "name": "Heard Island and McDonald Islands",
     "officialName": "Heard Island and McDonald Islands",
+    "nameJa": "ハード島とマクドナルド諸島",
+    "officialNameJa": "ハード島・マクドナルド諸島",
     "capital": [],
     "region": "Antarctic",
     "subregion": "",
@@ -2434,6 +2626,8 @@
     "numeric": "340",
     "name": "Honduras",
     "officialName": "Republic of Honduras",
+    "nameJa": "ホンジュラス",
+    "officialNameJa": "ホンジュラス共和国",
     "capital": [
       "Tegucigalpa"
     ],
@@ -2460,6 +2654,8 @@
     "numeric": "191",
     "name": "Croatia",
     "officialName": "Republic of Croatia",
+    "nameJa": "クロアチア",
+    "officialNameJa": "クロアチア共和国",
     "capital": [
       "Zagreb"
     ],
@@ -2488,6 +2684,8 @@
     "numeric": "332",
     "name": "Haiti",
     "officialName": "Republic of Haiti",
+    "nameJa": "ハイチ",
+    "officialNameJa": "ハイチ共和国",
     "capital": [
       "Port-au-Prince"
     ],
@@ -2512,6 +2710,8 @@
     "numeric": "348",
     "name": "Hungary",
     "officialName": "Hungary",
+    "nameJa": "ハンガリー",
+    "officialNameJa": "ハンガリー",
     "capital": [
       "Budapest"
     ],
@@ -2542,6 +2742,8 @@
     "numeric": "360",
     "name": "Indonesia",
     "officialName": "Republic of Indonesia",
+    "nameJa": "インドネシア",
+    "officialNameJa": "インドネシア共和国",
     "capital": [
       "Jakarta"
     ],
@@ -2568,6 +2770,8 @@
     "numeric": "372",
     "name": "Ireland",
     "officialName": "Republic of Ireland",
+    "nameJa": "アイルランド",
+    "officialNameJa": "アイルランド",
     "capital": [
       "Dublin"
     ],
@@ -2592,6 +2796,8 @@
     "numeric": "376",
     "name": "Israel",
     "officialName": "State of Israel",
+    "nameJa": "イスラエル",
+    "officialNameJa": "イスラエル国",
     "capital": [
       "Jerusalem"
     ],
@@ -2620,6 +2826,8 @@
     "numeric": "833",
     "name": "Isle of Man",
     "officialName": "Isle of Man",
+    "nameJa": "マン島",
+    "officialNameJa": "マン島",
     "capital": [
       "Douglas"
     ],
@@ -2642,6 +2850,8 @@
     "numeric": "356",
     "name": "India",
     "officialName": "Republic of India",
+    "nameJa": "インド",
+    "officialNameJa": "インド",
     "capital": [
       "New Delhi"
     ],
@@ -2671,6 +2881,8 @@
     "numeric": "086",
     "name": "British Indian Ocean Territory",
     "officialName": "British Indian Ocean Territory",
+    "nameJa": "イギリス領インド洋地域",
+    "officialNameJa": "英領インド洋地域",
     "capital": [
       "Diego Garcia"
     ],
@@ -2693,6 +2905,8 @@
     "numeric": "368",
     "name": "Iraq",
     "officialName": "Republic of Iraq",
+    "nameJa": "イラク",
+    "officialNameJa": "イラク共和国",
     "capital": [
       "Baghdad"
     ],
@@ -2722,6 +2936,8 @@
     "numeric": "364",
     "name": "Iran",
     "officialName": "Islamic Republic of Iran",
+    "nameJa": "イラン",
+    "officialNameJa": "イラン・イスラム共和国",
     "capital": [
       "Tehran"
     ],
@@ -2752,6 +2968,8 @@
     "numeric": "352",
     "name": "Iceland",
     "officialName": "Iceland",
+    "nameJa": "アイスランド",
+    "officialNameJa": "アイスランド",
     "capital": [
       "Reykjavik"
     ],
@@ -2774,6 +2992,8 @@
     "numeric": "380",
     "name": "Italy",
     "officialName": "Italian Republic",
+    "nameJa": "イタリア",
+    "officialNameJa": "イタリア共和国",
     "capital": [
       "Rome"
     ],
@@ -2803,6 +3023,8 @@
     "numeric": "832",
     "name": "Jersey",
     "officialName": "Bailiwick of Jersey",
+    "nameJa": "ジャージー",
+    "officialNameJa": "ジャージー島",
     "capital": [
       "Saint Helier"
     ],
@@ -2825,6 +3047,8 @@
     "numeric": "388",
     "name": "Jamaica",
     "officialName": "Jamaica",
+    "nameJa": "ジャマイカ",
+    "officialNameJa": "ジャマイカ",
     "capital": [
       "Kingston"
     ],
@@ -2847,6 +3071,8 @@
     "numeric": "400",
     "name": "Jordan",
     "officialName": "Hashemite Kingdom of Jordan",
+    "nameJa": "ヨルダン",
+    "officialNameJa": "ヨルダン・ハシミテ王国",
     "capital": [
       "Amman"
     ],
@@ -2875,6 +3101,8 @@
     "numeric": "392",
     "name": "Japan",
     "officialName": "Japan",
+    "nameJa": "日本",
+    "officialNameJa": "日本国",
     "capital": [
       "Tokyo"
     ],
@@ -2897,6 +3125,8 @@
     "numeric": "404",
     "name": "Kenya",
     "officialName": "Republic of Kenya",
+    "nameJa": "ケニア",
+    "officialNameJa": "ケニア共和国",
     "capital": [
       "Nairobi"
     ],
@@ -2925,6 +3155,8 @@
     "numeric": "417",
     "name": "Kyrgyzstan",
     "officialName": "Kyrgyz Republic",
+    "nameJa": "キルギス",
+    "officialNameJa": "キルギス共和国",
     "capital": [
       "Bishkek"
     ],
@@ -2952,6 +3184,8 @@
     "numeric": "116",
     "name": "Cambodia",
     "officialName": "Kingdom of Cambodia",
+    "nameJa": "カンボジア",
+    "officialNameJa": "カンボジア王国",
     "capital": [
       "Phnom Penh"
     ],
@@ -2978,6 +3212,8 @@
     "numeric": "296",
     "name": "Kiribati",
     "officialName": "Independent and Sovereign Republic of Kiribati",
+    "nameJa": "キリバス",
+    "officialNameJa": "キリバス共和国",
     "capital": [
       "South Tarawa"
     ],
@@ -3000,6 +3236,8 @@
     "numeric": "174",
     "name": "Comoros",
     "officialName": "Union of the Comoros",
+    "nameJa": "コモロ",
+    "officialNameJa": "コモロ連合",
     "capital": [
       "Moroni"
     ],
@@ -3022,6 +3260,8 @@
     "numeric": "659",
     "name": "Saint Kitts and Nevis",
     "officialName": "Federation of Saint Christopher and Nevis",
+    "nameJa": "セントキッツ・ネービス",
+    "officialNameJa": "セントキッツ・ネーヴィス連邦",
     "capital": [
       "Basseterre"
     ],
@@ -3044,6 +3284,8 @@
     "numeric": "408",
     "name": "North Korea",
     "officialName": "Democratic People's Republic of Korea",
+    "nameJa": "北朝鮮",
+    "officialNameJa": "朝鮮民主主義人民共和国",
     "capital": [
       "Pyongyang"
     ],
@@ -3070,6 +3312,8 @@
     "numeric": "410",
     "name": "South Korea",
     "officialName": "Republic of Korea",
+    "nameJa": "韓国",
+    "officialNameJa": "大韓民国",
     "capital": [
       "Seoul"
     ],
@@ -3094,6 +3338,8 @@
     "numeric": "414",
     "name": "Kuwait",
     "officialName": "State of Kuwait",
+    "nameJa": "クウェート",
+    "officialNameJa": "クウェート国",
     "capital": [
       "Kuwait City"
     ],
@@ -3119,6 +3365,8 @@
     "numeric": "136",
     "name": "Cayman Islands",
     "officialName": "Cayman Islands",
+    "nameJa": "ケイマン諸島",
+    "officialNameJa": "ケイマン諸島",
     "capital": [
       "George Town"
     ],
@@ -3141,6 +3389,8 @@
     "numeric": "398",
     "name": "Kazakhstan",
     "officialName": "Republic of Kazakhstan",
+    "nameJa": "カザフスタン",
+    "officialNameJa": "カザフスタン共和国",
     "capital": [
       "Astana"
     ],
@@ -3169,6 +3419,8 @@
     "numeric": "418",
     "name": "Laos",
     "officialName": "Lao People's Democratic Republic",
+    "nameJa": "ラオス",
+    "officialNameJa": "ラオス人民民主共和国",
     "capital": [
       "Vientiane"
     ],
@@ -3197,6 +3449,8 @@
     "numeric": "422",
     "name": "Lebanon",
     "officialName": "Lebanese Republic",
+    "nameJa": "レバノン",
+    "officialNameJa": "レバノン共和国",
     "capital": [
       "Beirut"
     ],
@@ -3222,6 +3476,8 @@
     "numeric": "662",
     "name": "Saint Lucia",
     "officialName": "Saint Lucia",
+    "nameJa": "セントルシア",
+    "officialNameJa": "セントルシア",
     "capital": [
       "Castries"
     ],
@@ -3244,6 +3500,8 @@
     "numeric": "438",
     "name": "Liechtenstein",
     "officialName": "Principality of Liechtenstein",
+    "nameJa": "リヒテンシュタイン",
+    "officialNameJa": "リヒテンシュタイン公国",
     "capital": [
       "Vaduz"
     ],
@@ -3269,6 +3527,8 @@
     "numeric": "144",
     "name": "Sri Lanka",
     "officialName": "Democratic Socialist Republic of Sri Lanka",
+    "nameJa": "スリランカ",
+    "officialNameJa": "スリランカ民主社会主義共和国",
     "capital": [
       "Colombo"
     ],
@@ -3293,6 +3553,8 @@
     "numeric": "430",
     "name": "Liberia",
     "officialName": "Republic of Liberia",
+    "nameJa": "リベリア",
+    "officialNameJa": "リベリア共和国",
     "capital": [
       "Monrovia"
     ],
@@ -3319,6 +3581,8 @@
     "numeric": "426",
     "name": "Lesotho",
     "officialName": "Kingdom of Lesotho",
+    "nameJa": "レソト",
+    "officialNameJa": "レソト王国",
     "capital": [
       "Maseru"
     ],
@@ -3343,6 +3607,8 @@
     "numeric": "440",
     "name": "Lithuania",
     "officialName": "Republic of Lithuania",
+    "nameJa": "リトアニア",
+    "officialNameJa": "リトアニア共和国",
     "capital": [
       "Vilnius"
     ],
@@ -3370,6 +3636,8 @@
     "numeric": "442",
     "name": "Luxembourg",
     "officialName": "Grand Duchy of Luxembourg",
+    "nameJa": "ルクセンブルク",
+    "officialNameJa": "ルクセンブルク大公国",
     "capital": [
       "Luxembourg"
     ],
@@ -3396,6 +3664,8 @@
     "numeric": "428",
     "name": "Latvia",
     "officialName": "Republic of Latvia",
+    "nameJa": "ラトビア",
+    "officialNameJa": "ラトビア共和国",
     "capital": [
       "Riga"
     ],
@@ -3423,6 +3693,8 @@
     "numeric": "434",
     "name": "Libya",
     "officialName": "State of Libya",
+    "nameJa": "リビア",
+    "officialNameJa": "リビア",
     "capital": [
       "Tripoli"
     ],
@@ -3452,6 +3724,8 @@
     "numeric": "504",
     "name": "Morocco",
     "officialName": "Kingdom of Morocco",
+    "nameJa": "モロッコ",
+    "officialNameJa": "モロッコ王国",
     "capital": [
       "Rabat"
     ],
@@ -3478,6 +3752,8 @@
     "numeric": "492",
     "name": "Monaco",
     "officialName": "Principality of Monaco",
+    "nameJa": "モナコ",
+    "officialNameJa": "モナコ公国",
     "capital": [
       "Monaco"
     ],
@@ -3502,6 +3778,8 @@
     "numeric": "498",
     "name": "Moldova",
     "officialName": "Republic of Moldova",
+    "nameJa": "モルドバ",
+    "officialNameJa": "モルドバ共和国",
     "capital": [
       "Chișinău"
     ],
@@ -3527,6 +3805,8 @@
     "numeric": "499",
     "name": "Montenegro",
     "officialName": "Montenegro",
+    "nameJa": "モンテネグロ",
+    "officialNameJa": "モンテネグロ",
     "capital": [
       "Podgorica"
     ],
@@ -3555,6 +3835,8 @@
     "numeric": "663",
     "name": "Saint Martin",
     "officialName": "Saint Martin",
+    "nameJa": "サン・マルタン",
+    "officialNameJa": "サンマルタン",
     "capital": [
       "Marigot"
     ],
@@ -3579,6 +3861,8 @@
     "numeric": "450",
     "name": "Madagascar",
     "officialName": "Republic of Madagascar",
+    "nameJa": "マダガスカル",
+    "officialNameJa": "マダガスカル共和国",
     "capital": [
       "Antananarivo"
     ],
@@ -3601,6 +3885,8 @@
     "numeric": "584",
     "name": "Marshall Islands",
     "officialName": "Republic of the Marshall Islands",
+    "nameJa": "マーシャル諸島",
+    "officialNameJa": "マーシャル諸島共和国",
     "capital": [
       "Majuro"
     ],
@@ -3623,6 +3909,8 @@
     "numeric": "807",
     "name": "North Macedonia",
     "officialName": "Republic of North Macedonia",
+    "nameJa": "北マケドニア",
+    "officialNameJa": "北マケドニア共和国",
     "capital": [
       "Skopje"
     ],
@@ -3651,6 +3939,8 @@
     "numeric": "466",
     "name": "Mali",
     "officialName": "Republic of Mali",
+    "nameJa": "マリ",
+    "officialNameJa": "マリ共和国",
     "capital": [
       "Bamako"
     ],
@@ -3681,6 +3971,8 @@
     "numeric": "104",
     "name": "Myanmar",
     "officialName": "Republic of the Union of Myanmar",
+    "nameJa": "ミャンマー",
+    "officialNameJa": "ミャンマー連邦共和国",
     "capital": [
       "Naypyidaw"
     ],
@@ -3709,6 +4001,8 @@
     "numeric": "496",
     "name": "Mongolia",
     "officialName": "Mongolia",
+    "nameJa": "モンゴル",
+    "officialNameJa": "モンゴル国",
     "capital": [
       "Ulan Bator"
     ],
@@ -3734,6 +4028,8 @@
     "numeric": "446",
     "name": "Macau",
     "officialName": "Macao Special Administrative Region of the People's Republic of China",
+    "nameJa": "マカオ",
+    "officialNameJa": "澳門特別行政区",
     "capital": [],
     "region": "Asia",
     "subregion": "Eastern Asia",
@@ -3756,6 +4052,8 @@
     "numeric": "580",
     "name": "Northern Mariana Islands",
     "officialName": "Commonwealth of the Northern Mariana Islands",
+    "nameJa": "北マリアナ諸島",
+    "officialNameJa": "北マリアナ諸島",
     "capital": [
       "Saipan"
     ],
@@ -3778,6 +4076,8 @@
     "numeric": "474",
     "name": "Martinique",
     "officialName": "Martinique",
+    "nameJa": "マルティニーク",
+    "officialNameJa": "マルチニーク島",
     "capital": [
       "Fort-de-France"
     ],
@@ -3800,6 +4100,8 @@
     "numeric": "478",
     "name": "Mauritania",
     "officialName": "Islamic Republic of Mauritania",
+    "nameJa": "モーリタニア",
+    "officialNameJa": "モーリタニア・イスラム共和国",
     "capital": [
       "Nouakchott"
     ],
@@ -3827,6 +4129,8 @@
     "numeric": "500",
     "name": "Montserrat",
     "officialName": "Montserrat",
+    "nameJa": "モントセラト",
+    "officialNameJa": "モントセラト",
     "capital": [
       "Plymouth"
     ],
@@ -3849,6 +4153,8 @@
     "numeric": "470",
     "name": "Malta",
     "officialName": "Republic of Malta",
+    "nameJa": "マルタ",
+    "officialNameJa": "マルタ共和国",
     "capital": [
       "Valletta"
     ],
@@ -3871,6 +4177,8 @@
     "numeric": "480",
     "name": "Mauritius",
     "officialName": "Republic of Mauritius",
+    "nameJa": "モーリシャス",
+    "officialNameJa": "モーリシャス共和国",
     "capital": [
       "Port Louis"
     ],
@@ -3893,6 +4201,8 @@
     "numeric": "462",
     "name": "Maldives",
     "officialName": "Republic of the Maldives",
+    "nameJa": "モルディブ",
+    "officialNameJa": "モルディブ共和国",
     "capital": [
       "Malé"
     ],
@@ -3915,6 +4225,8 @@
     "numeric": "454",
     "name": "Malawi",
     "officialName": "Republic of Malawi",
+    "nameJa": "マラウイ",
+    "officialNameJa": "マラウイ共和国",
     "capital": [
       "Lilongwe"
     ],
@@ -3941,6 +4253,8 @@
     "numeric": "484",
     "name": "Mexico",
     "officialName": "United Mexican States",
+    "nameJa": "メキシコ",
+    "officialNameJa": "メキシコ合衆国",
     "capital": [
       "Mexico City"
     ],
@@ -3967,6 +4281,8 @@
     "numeric": "458",
     "name": "Malaysia",
     "officialName": "Malaysia",
+    "nameJa": "マレーシア",
+    "officialNameJa": "マレーシア",
     "capital": [
       "Kuala Lumpur"
     ],
@@ -3993,6 +4309,8 @@
     "numeric": "508",
     "name": "Mozambique",
     "officialName": "Republic of Mozambique",
+    "nameJa": "モザンビーク",
+    "officialNameJa": "モザンビーク共和国",
     "capital": [
       "Maputo"
     ],
@@ -4022,6 +4340,8 @@
     "numeric": "516",
     "name": "Namibia",
     "officialName": "Republic of Namibia",
+    "nameJa": "ナミビア",
+    "officialNameJa": "ナミビア共和国",
     "capital": [
       "Windhoek"
     ],
@@ -4049,6 +4369,8 @@
     "numeric": "540",
     "name": "New Caledonia",
     "officialName": "New Caledonia",
+    "nameJa": "ニューカレドニア",
+    "officialNameJa": "ニューカレドニア",
     "capital": [
       "Nouméa"
     ],
@@ -4071,6 +4393,8 @@
     "numeric": "562",
     "name": "Niger",
     "officialName": "Republic of Niger",
+    "nameJa": "ニジェール",
+    "officialNameJa": "ニジェール共和国",
     "capital": [
       "Niamey"
     ],
@@ -4101,6 +4425,8 @@
     "numeric": "574",
     "name": "Norfolk Island",
     "officialName": "Territory of Norfolk Island",
+    "nameJa": "ノーフォーク島",
+    "officialNameJa": "ノーフォーク島",
     "capital": [
       "Kingston"
     ],
@@ -4123,6 +4449,8 @@
     "numeric": "566",
     "name": "Nigeria",
     "officialName": "Federal Republic of Nigeria",
+    "nameJa": "ナイジェリア",
+    "officialNameJa": "ナイジェリア連邦共和国",
     "capital": [
       "Abuja"
     ],
@@ -4150,6 +4478,8 @@
     "numeric": "558",
     "name": "Nicaragua",
     "officialName": "Republic of Nicaragua",
+    "nameJa": "ニカラグア",
+    "officialNameJa": "ニカラグア共和国",
     "capital": [
       "Managua"
     ],
@@ -4175,6 +4505,8 @@
     "numeric": "528",
     "name": "Netherlands",
     "officialName": "Kingdom of the Netherlands",
+    "nameJa": "オランダ",
+    "officialNameJa": "オランダ王国",
     "capital": [
       "Amsterdam"
     ],
@@ -4200,6 +4532,8 @@
     "numeric": "578",
     "name": "Norway",
     "officialName": "Kingdom of Norway",
+    "nameJa": "ノルウェー",
+    "officialNameJa": "ノルウェー王国",
     "capital": [
       "Oslo"
     ],
@@ -4226,6 +4560,8 @@
     "numeric": "524",
     "name": "Nepal",
     "officialName": "Federal Democratic Republic of Nepal",
+    "nameJa": "ネパール",
+    "officialNameJa": "ネパール連邦民主共和国",
     "capital": [
       "Kathmandu"
     ],
@@ -4251,6 +4587,8 @@
     "numeric": "520",
     "name": "Nauru",
     "officialName": "Republic of Nauru",
+    "nameJa": "ナウル",
+    "officialNameJa": "ナウル共和国",
     "capital": [
       "Yaren"
     ],
@@ -4273,6 +4611,8 @@
     "numeric": "570",
     "name": "Niue",
     "officialName": "Niue",
+    "nameJa": "ニウエ",
+    "officialNameJa": "ニウエ",
     "capital": [
       "Alofi"
     ],
@@ -4295,6 +4635,8 @@
     "numeric": "554",
     "name": "New Zealand",
     "officialName": "New Zealand",
+    "nameJa": "ニュージーランド",
+    "officialNameJa": "ニュージーランド",
     "capital": [
       "Wellington"
     ],
@@ -4317,6 +4659,8 @@
     "numeric": "512",
     "name": "Oman",
     "officialName": "Sultanate of Oman",
+    "nameJa": "オマーン",
+    "officialNameJa": "オマーン国",
     "capital": [
       "Muscat"
     ],
@@ -4343,6 +4687,8 @@
     "numeric": "591",
     "name": "Panama",
     "officialName": "Republic of Panama",
+    "nameJa": "パナマ",
+    "officialNameJa": "パナマ共和国",
     "capital": [
       "Panama City"
     ],
@@ -4368,6 +4714,8 @@
     "numeric": "604",
     "name": "Peru",
     "officialName": "Republic of Peru",
+    "nameJa": "ペルー",
+    "officialNameJa": "ペルー共和国",
     "capital": [
       "Lima"
     ],
@@ -4396,6 +4744,8 @@
     "numeric": "258",
     "name": "French Polynesia",
     "officialName": "French Polynesia",
+    "nameJa": "フランス領ポリネシア",
+    "officialNameJa": "フランス領ポリネシア",
     "capital": [
       "Papeetē"
     ],
@@ -4418,6 +4768,8 @@
     "numeric": "598",
     "name": "Papua New Guinea",
     "officialName": "Independent State of Papua New Guinea",
+    "nameJa": "パプアニューギニア",
+    "officialNameJa": "パプアニューギニア独立国",
     "capital": [
       "Port Moresby"
     ],
@@ -4442,6 +4794,8 @@
     "numeric": "608",
     "name": "Philippines",
     "officialName": "Republic of the Philippines",
+    "nameJa": "フィリピン",
+    "officialNameJa": "フィリピン共和国",
     "capital": [
       "Manila"
     ],
@@ -4464,6 +4818,8 @@
     "numeric": "586",
     "name": "Pakistan",
     "officialName": "Islamic Republic of Pakistan",
+    "nameJa": "パキスタン",
+    "officialNameJa": "パキスタン・イスラム共和国",
     "capital": [
       "Islamabad"
     ],
@@ -4491,6 +4847,8 @@
     "numeric": "616",
     "name": "Poland",
     "officialName": "Republic of Poland",
+    "nameJa": "ポーランド",
+    "officialNameJa": "ポーランド共和国",
     "capital": [
       "Warsaw"
     ],
@@ -4521,6 +4879,8 @@
     "numeric": "666",
     "name": "Saint Pierre and Miquelon",
     "officialName": "Saint Pierre and Miquelon",
+    "nameJa": "サンピエール島及びミクロン島",
+    "officialNameJa": "サンピエール島・ミクロン島",
     "capital": [
       "Saint-Pierre"
     ],
@@ -4543,6 +4903,8 @@
     "numeric": "612",
     "name": "Pitcairn Islands",
     "officialName": "Pitcairn Group of Islands",
+    "nameJa": "ピトケアン諸島",
+    "officialNameJa": "ピトケアン諸島",
     "capital": [
       "Adamstown"
     ],
@@ -4565,6 +4927,8 @@
     "numeric": "630",
     "name": "Puerto Rico",
     "officialName": "Commonwealth of Puerto Rico",
+    "nameJa": "プエルトリコ",
+    "officialNameJa": "プエルトリコ",
     "capital": [
       "San Juan"
     ],
@@ -4587,6 +4951,8 @@
     "numeric": "275",
     "name": "Palestine",
     "officialName": "State of Palestine",
+    "nameJa": "パレスチナ",
+    "officialNameJa": "パレスチナ",
     "capital": [
       "Ramallah"
     ],
@@ -4613,6 +4979,8 @@
     "numeric": "620",
     "name": "Portugal",
     "officialName": "Portuguese Republic",
+    "nameJa": "ポルトガル",
+    "officialNameJa": "ポルトガル共和国",
     "capital": [
       "Lisbon"
     ],
@@ -4637,6 +5005,8 @@
     "numeric": "585",
     "name": "Palau",
     "officialName": "Republic of Palau",
+    "nameJa": "パラオ",
+    "officialNameJa": "パラオ共和国",
     "capital": [
       "Ngerulmud"
     ],
@@ -4659,6 +5029,8 @@
     "numeric": "600",
     "name": "Paraguay",
     "officialName": "Republic of Paraguay",
+    "nameJa": "パラグアイ",
+    "officialNameJa": "パラグアイ共和国",
     "capital": [
       "Asunción"
     ],
@@ -4685,6 +5057,8 @@
     "numeric": "634",
     "name": "Qatar",
     "officialName": "State of Qatar",
+    "nameJa": "カタール",
+    "officialNameJa": "カタール国",
     "capital": [
       "Doha"
     ],
@@ -4709,6 +5083,8 @@
     "numeric": "638",
     "name": "Réunion",
     "officialName": "Réunion Island",
+    "nameJa": "レユニオン",
+    "officialNameJa": "レユニオン",
     "capital": [
       "Saint-Denis"
     ],
@@ -4731,6 +5107,8 @@
     "numeric": "642",
     "name": "Romania",
     "officialName": "Romania",
+    "nameJa": "ルーマニア",
+    "officialNameJa": "ルーマニア",
     "capital": [
       "Bucharest"
     ],
@@ -4759,6 +5137,8 @@
     "numeric": "688",
     "name": "Serbia",
     "officialName": "Republic of Serbia",
+    "nameJa": "セルビア",
+    "officialNameJa": "セルビア共和国",
     "capital": [
       "Belgrade"
     ],
@@ -4790,6 +5170,8 @@
     "numeric": "643",
     "name": "Russia",
     "officialName": "Russian Federation",
+    "nameJa": "ロシア",
+    "officialNameJa": "ロシア連邦",
     "capital": [
       "Moscow"
     ],
@@ -4827,6 +5209,8 @@
     "numeric": "646",
     "name": "Rwanda",
     "officialName": "Republic of Rwanda",
+    "nameJa": "ルワンダ",
+    "officialNameJa": "ルワンダ共和国",
     "capital": [
       "Kigali"
     ],
@@ -4854,6 +5238,8 @@
     "numeric": "682",
     "name": "Saudi Arabia",
     "officialName": "Kingdom of Saudi Arabia",
+    "nameJa": "サウジアラビア",
+    "officialNameJa": "サウジアラビア王国",
     "capital": [
       "Riyadh"
     ],
@@ -4884,6 +5270,8 @@
     "numeric": "090",
     "name": "Solomon Islands",
     "officialName": "Solomon Islands",
+    "nameJa": "ソロモン諸島",
+    "officialNameJa": "ソロモン諸島",
     "capital": [
       "Honiara"
     ],
@@ -4906,6 +5294,8 @@
     "numeric": "690",
     "name": "Seychelles",
     "officialName": "Republic of Seychelles",
+    "nameJa": "セーシェル",
+    "officialNameJa": "セーシェル共和国",
     "capital": [
       "Victoria"
     ],
@@ -4928,6 +5318,8 @@
     "numeric": "729",
     "name": "Sudan",
     "officialName": "Republic of the Sudan",
+    "nameJa": "スーダン",
+    "officialNameJa": "スーダン共和国",
     "capital": [
       "Khartoum"
     ],
@@ -4958,6 +5350,8 @@
     "numeric": "752",
     "name": "Sweden",
     "officialName": "Kingdom of Sweden",
+    "nameJa": "スウェーデン",
+    "officialNameJa": "スウェーデン王国",
     "capital": [
       "Stockholm"
     ],
@@ -4983,6 +5377,8 @@
     "numeric": "702",
     "name": "Singapore",
     "officialName": "Republic of Singapore",
+    "nameJa": "シンガポール",
+    "officialNameJa": "シンガポール共和国",
     "capital": [
       "Singapore"
     ],
@@ -5005,6 +5401,8 @@
     "numeric": "654",
     "name": "Saint Helena, Ascension and Tristan da Cunha",
     "officialName": "Saint Helena, Ascension and Tristan da Cunha",
+    "nameJa": "セントヘレナ",
+    "officialNameJa": "セントヘレナ・アセンション・トリスタンダクーニャ",
     "capital": [
       "Jamestown"
     ],
@@ -5027,6 +5425,8 @@
     "numeric": "705",
     "name": "Slovenia",
     "officialName": "Republic of Slovenia",
+    "nameJa": "スロベニア",
+    "officialNameJa": "スロベニア共和国",
     "capital": [
       "Ljubljana"
     ],
@@ -5054,6 +5454,8 @@
     "numeric": "744",
     "name": "Svalbard and Jan Mayen",
     "officialName": "Svalbard og Jan Mayen",
+    "nameJa": "スヴァールバル諸島およびヤンマイエン島",
+    "officialNameJa": "スヴァールバル諸島・ヤンマイエン島",
     "capital": [
       "Longyearbyen"
     ],
@@ -5076,6 +5478,8 @@
     "numeric": "703",
     "name": "Slovakia",
     "officialName": "Slovak Republic",
+    "nameJa": "スロバキア",
+    "officialNameJa": "スロバキア共和国",
     "capital": [
       "Bratislava"
     ],
@@ -5104,6 +5508,8 @@
     "numeric": "694",
     "name": "Sierra Leone",
     "officialName": "Republic of Sierra Leone",
+    "nameJa": "シエラレオネ",
+    "officialNameJa": "シエラレオネ共和国",
     "capital": [
       "Freetown"
     ],
@@ -5129,6 +5535,8 @@
     "numeric": "674",
     "name": "San Marino",
     "officialName": "Most Serene Republic of San Marino",
+    "nameJa": "サンマリノ",
+    "officialNameJa": "サンマリノ共和国",
     "capital": [
       "City of San Marino"
     ],
@@ -5153,6 +5561,8 @@
     "numeric": "686",
     "name": "Senegal",
     "officialName": "Republic of Senegal",
+    "nameJa": "セネガル",
+    "officialNameJa": "セネガル共和国",
     "capital": [
       "Dakar"
     ],
@@ -5181,6 +5591,8 @@
     "numeric": "706",
     "name": "Somalia",
     "officialName": "Federal Republic of Somalia",
+    "nameJa": "ソマリア",
+    "officialNameJa": "ソマリア連邦共和国",
     "capital": [
       "Mogadishu"
     ],
@@ -5207,6 +5619,8 @@
     "numeric": "740",
     "name": "Suriname",
     "officialName": "Republic of Suriname",
+    "nameJa": "スリナム",
+    "officialNameJa": "スリナム共和国",
     "capital": [
       "Paramaribo"
     ],
@@ -5233,6 +5647,8 @@
     "numeric": "728",
     "name": "South Sudan",
     "officialName": "Republic of South Sudan",
+    "nameJa": "南スーダン",
+    "officialNameJa": "南スーダン共和国",
     "capital": [
       "Juba"
     ],
@@ -5262,6 +5678,8 @@
     "numeric": "678",
     "name": "São Tomé and Príncipe",
     "officialName": "Democratic Republic of São Tomé and Príncipe",
+    "nameJa": "サントメ・プリンシペ",
+    "officialNameJa": "サントメ・プリンシペ民主共和国",
     "capital": [
       "São Tomé"
     ],
@@ -5284,6 +5702,8 @@
     "numeric": "222",
     "name": "El Salvador",
     "officialName": "Republic of El Salvador",
+    "nameJa": "エルサルバドル",
+    "officialNameJa": "エルサルバドル共和国",
     "capital": [
       "San Salvador"
     ],
@@ -5309,6 +5729,8 @@
     "numeric": "534",
     "name": "Sint Maarten",
     "officialName": "Sint Maarten",
+    "nameJa": "シント・マールテン",
+    "officialNameJa": "シント・マールテン",
     "capital": [
       "Philipsburg"
     ],
@@ -5333,6 +5755,8 @@
     "numeric": "760",
     "name": "Syria",
     "officialName": "Syrian Arab Republic",
+    "nameJa": "シリア",
+    "officialNameJa": "シリア・アラブ共和国",
     "capital": [
       "Damascus"
     ],
@@ -5361,6 +5785,8 @@
     "numeric": "748",
     "name": "Eswatini",
     "officialName": "Kingdom of Eswatini",
+    "nameJa": "エスワティニ",
+    "officialNameJa": "エスワティニ王国",
     "capital": [
       "Lobamba"
     ],
@@ -5386,6 +5812,8 @@
     "numeric": "796",
     "name": "Turks and Caicos Islands",
     "officialName": "Turks and Caicos Islands",
+    "nameJa": "タークス・カイコス諸島",
+    "officialNameJa": "タークス・カイコス諸島",
     "capital": [
       "Cockburn Town"
     ],
@@ -5408,6 +5836,8 @@
     "numeric": "148",
     "name": "Chad",
     "officialName": "Republic of Chad",
+    "nameJa": "チャド",
+    "officialNameJa": "チャド共和国",
     "capital": [
       "N'Djamena"
     ],
@@ -5437,6 +5867,8 @@
     "numeric": "260",
     "name": "French Southern and Antarctic Lands",
     "officialName": "Territory of the French Southern and Antarctic Lands",
+    "nameJa": "フランス領南方・南極地域",
+    "officialNameJa": "フランス領極南諸島",
     "capital": [
       "Port-aux-Français"
     ],
@@ -5459,6 +5891,8 @@
     "numeric": "768",
     "name": "Togo",
     "officialName": "Togolese Republic",
+    "nameJa": "トーゴ",
+    "officialNameJa": "トーゴ共和国",
     "capital": [
       "Lomé"
     ],
@@ -5485,6 +5919,8 @@
     "numeric": "764",
     "name": "Thailand",
     "officialName": "Kingdom of Thailand",
+    "nameJa": "タイ",
+    "officialNameJa": "タイ王国",
     "capital": [
       "Bangkok"
     ],
@@ -5512,6 +5948,8 @@
     "numeric": "762",
     "name": "Tajikistan",
     "officialName": "Republic of Tajikistan",
+    "nameJa": "タジキスタン",
+    "officialNameJa": "タジキスタン共和国",
     "capital": [
       "Dushanbe"
     ],
@@ -5539,6 +5977,8 @@
     "numeric": "772",
     "name": "Tokelau",
     "officialName": "Tokelau",
+    "nameJa": "トケラウ",
+    "officialNameJa": "トケラウ諸島",
     "capital": [
       "Fakaofo"
     ],
@@ -5561,6 +6001,8 @@
     "numeric": "626",
     "name": "Timor-Leste",
     "officialName": "Democratic Republic of Timor-Leste",
+    "nameJa": "東ティモール",
+    "officialNameJa": "東ティモール民主共和国",
     "capital": [
       "Dili"
     ],
@@ -5585,6 +6027,8 @@
     "numeric": "795",
     "name": "Turkmenistan",
     "officialName": "Turkmenistan",
+    "nameJa": "トルクメニスタン",
+    "officialNameJa": "トルクメニスタン",
     "capital": [
       "Ashgabat"
     ],
@@ -5612,6 +6056,8 @@
     "numeric": "788",
     "name": "Tunisia",
     "officialName": "Tunisian Republic",
+    "nameJa": "チュニジア",
+    "officialNameJa": "チュニジア共和国",
     "capital": [
       "Tunis"
     ],
@@ -5637,6 +6083,8 @@
     "numeric": "776",
     "name": "Tonga",
     "officialName": "Kingdom of Tonga",
+    "nameJa": "トンガ",
+    "officialNameJa": "トンガ王国",
     "capital": [
       "Nuku'alofa"
     ],
@@ -5659,6 +6107,8 @@
     "numeric": "792",
     "name": "Türkiye",
     "officialName": "Republic of Türkiye",
+    "nameJa": "トルコ",
+    "officialNameJa": "トルコ共和国",
     "capital": [
       "Ankara"
     ],
@@ -5690,6 +6140,8 @@
     "numeric": "780",
     "name": "Trinidad and Tobago",
     "officialName": "Republic of Trinidad and Tobago",
+    "nameJa": "トリニダード・トバゴ",
+    "officialNameJa": "トリニダード・トバゴ共和国",
     "capital": [
       "Port of Spain"
     ],
@@ -5712,6 +6164,8 @@
     "numeric": "798",
     "name": "Tuvalu",
     "officialName": "Tuvalu",
+    "nameJa": "ツバル",
+    "officialNameJa": "ツバル",
     "capital": [
       "Funafuti"
     ],
@@ -5734,6 +6188,8 @@
     "numeric": "158",
     "name": "Taiwan",
     "officialName": "Republic of China (Taiwan)",
+    "nameJa": "台湾",
+    "officialNameJa": "中華民国",
     "capital": [
       "Taipei"
     ],
@@ -5756,6 +6212,8 @@
     "numeric": "834",
     "name": "Tanzania",
     "officialName": "United Republic of Tanzania",
+    "nameJa": "タンザニア",
+    "officialNameJa": "タンザニア連合共和国",
     "capital": [
       "Dodoma"
     ],
@@ -5787,6 +6245,8 @@
     "numeric": "804",
     "name": "Ukraine",
     "officialName": "Ukraine",
+    "nameJa": "ウクライナ",
+    "officialNameJa": "ウクライナ",
     "capital": [
       "Kyiv"
     ],
@@ -5817,6 +6277,8 @@
     "numeric": "800",
     "name": "Uganda",
     "officialName": "Republic of Uganda",
+    "nameJa": "ウガンダ",
+    "officialNameJa": "ウガンダ共和国",
     "capital": [
       "Kampala"
     ],
@@ -5845,6 +6307,8 @@
     "numeric": "581",
     "name": "United States Minor Outlying Islands",
     "officialName": "United States Minor Outlying Islands",
+    "nameJa": "合衆国領有小離島",
+    "officialNameJa": "米領小離島",
     "capital": [],
     "region": "Americas",
     "subregion": "North America",
@@ -5865,6 +6329,8 @@
     "numeric": "840",
     "name": "United States",
     "officialName": "United States of America",
+    "nameJa": "アメリカ",
+    "officialNameJa": "アメリカ合衆国",
     "capital": [
       "Washington D.C."
     ],
@@ -5890,6 +6356,8 @@
     "numeric": "858",
     "name": "Uruguay",
     "officialName": "Oriental Republic of Uruguay",
+    "nameJa": "ウルグアイ",
+    "officialNameJa": "ウルグアイ東方共和国",
     "capital": [
       "Montevideo"
     ],
@@ -5915,6 +6383,8 @@
     "numeric": "860",
     "name": "Uzbekistan",
     "officialName": "Republic of Uzbekistan",
+    "nameJa": "ウズベキスタン",
+    "officialNameJa": "ウズベキスタン共和国",
     "capital": [
       "Tashkent"
     ],
@@ -5943,6 +6413,8 @@
     "numeric": "336",
     "name": "Vatican City",
     "officialName": "Vatican City State",
+    "nameJa": "バチカン",
+    "officialNameJa": "バチカン市国",
     "capital": [
       "Vatican City"
     ],
@@ -5967,6 +6439,8 @@
     "numeric": "670",
     "name": "Saint Vincent and the Grenadines",
     "officialName": "Saint Vincent and the Grenadines",
+    "nameJa": "セントビンセント・グレナディーン",
+    "officialNameJa": "セントビンセント・グレナディーン諸島",
     "capital": [
       "Kingstown"
     ],
@@ -5989,6 +6463,8 @@
     "numeric": "862",
     "name": "Venezuela",
     "officialName": "Bolivarian Republic of Venezuela",
+    "nameJa": "ベネズエラ",
+    "officialNameJa": "ベネズエラ・ボリバル共和国",
     "capital": [
       "Caracas"
     ],
@@ -6015,6 +6491,8 @@
     "numeric": "092",
     "name": "British Virgin Islands",
     "officialName": "Virgin Islands",
+    "nameJa": "イギリス領ヴァージン諸島",
+    "officialNameJa": "英領ヴァージン諸島",
     "capital": [
       "Road Town"
     ],
@@ -6037,6 +6515,8 @@
     "numeric": "850",
     "name": "United States Virgin Islands",
     "officialName": "Virgin Islands of the United States",
+    "nameJa": "アメリカ領ヴァージン諸島",
+    "officialNameJa": "米領ヴァージン諸島",
     "capital": [
       "Charlotte Amalie"
     ],
@@ -6059,6 +6539,8 @@
     "numeric": "704",
     "name": "Vietnam",
     "officialName": "Socialist Republic of Vietnam",
+    "nameJa": "ベトナム",
+    "officialNameJa": "ベトナム社会主義共和国",
     "capital": [
       "Hanoi"
     ],
@@ -6085,6 +6567,8 @@
     "numeric": "548",
     "name": "Vanuatu",
     "officialName": "Republic of Vanuatu",
+    "nameJa": "バヌアツ",
+    "officialNameJa": "バヌアツ共和国",
     "capital": [
       "Port Vila"
     ],
@@ -6107,6 +6591,8 @@
     "numeric": "876",
     "name": "Wallis and Futuna",
     "officialName": "Territory of the Wallis and Futuna Islands",
+    "nameJa": "ウォリス・フツナ",
+    "officialNameJa": "ワリス・フテュナ諸島",
     "capital": [
       "Mata-Utu"
     ],
@@ -6129,6 +6615,8 @@
     "numeric": "882",
     "name": "Samoa",
     "officialName": "Independent State of Samoa",
+    "nameJa": "サモア",
+    "officialNameJa": "サモア独立国",
     "capital": [
       "Apia"
     ],
@@ -6151,6 +6639,8 @@
     "numeric": "",
     "name": "Kosovo",
     "officialName": "Republic of Kosovo",
+    "nameJa": "コソボ",
+    "officialNameJa": "コソボ共和国",
     "capital": [
       "Pristina"
     ],
@@ -6178,6 +6668,8 @@
     "numeric": "887",
     "name": "Yemen",
     "officialName": "Republic of Yemen",
+    "nameJa": "イエメン",
+    "officialNameJa": "イエメン共和国",
     "capital": [
       "Sana'a"
     ],
@@ -6203,6 +6695,8 @@
     "numeric": "175",
     "name": "Mayotte",
     "officialName": "Department of Mayotte",
+    "nameJa": "マヨット",
+    "officialNameJa": "マイヨット島",
     "capital": [
       "Mamoudzou"
     ],
@@ -6225,6 +6719,8 @@
     "numeric": "710",
     "name": "South Africa",
     "officialName": "Republic of South Africa",
+    "nameJa": "南アフリカ",
+    "officialNameJa": "南アフリカ共和国",
     "capital": [
       "Pretoria",
       "Bloemfontein",
@@ -6256,6 +6752,8 @@
     "numeric": "894",
     "name": "Zambia",
     "officialName": "Republic of Zambia",
+    "nameJa": "ザンビア",
+    "officialNameJa": "ザンビア共和国",
     "capital": [
       "Lusaka"
     ],
@@ -6287,6 +6785,8 @@
     "numeric": "716",
     "name": "Zimbabwe",
     "officialName": "Republic of Zimbabwe",
+    "nameJa": "ジンバブエ",
+    "officialNameJa": "ジンバブエ共和国",
     "capital": [
       "Harare"
     ],
