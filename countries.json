@@ -2217,7 +2217,7 @@
     "name": "Equatorial Guinea",
     "officialName": "Republic of Equatorial Guinea",
     "capital": [
-      "Malabo"
+      "Ciudad de la Paz"
     ],
     "region": "Africa",
     "subregion": "Middle Africa",
@@ -5958,7 +5958,7 @@
     ],
     "landlocked": true,
     "independent": true,
-    "unMember": true
+    "unMember": false
   },
   {
     "code": "vc",

@@ -8,6 +8,7 @@ const countries = JSON.parse(fs.readFileSync(path.join(root, 'countries.json'), 
 const expected = countries.map((c) => `${c.code}.svg`).sort();
 
 assert.equal(new Set(expected).size, 250);
+assert.equal(countries.filter((c) => c.unMember).length, 193);
 for (const c of countries) assert.ok(c.name && c.officialName && c.alpha3, c.code);
 for (const dir of ['flags', 'shapes']) {
   assert.deepEqual(fs.readdirSync(path.join(root, dir)).sort(), expected);

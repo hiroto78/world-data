@@ -172,6 +172,12 @@ function geometryFor(country) {
   return readJson(pkg('world-countries', 'data', file)).features[0].geometry;
 }
 
+// Fixes for errors or outdated values in world-countries 5.1.0.
+const CORRECTIONS = {
+  GQ: { capital: ['Ciudad de la Paz'] }, // capital moved in January 2026
+  VA: { unMember: false }, // observer state, not a member
+};
+
 for (const dir of ['flags', 'shapes', 'LICENSES']) {
   fs.rmSync(out(dir), { recursive: true, force: true });
   fs.mkdirSync(out(dir));
@@ -194,6 +200,7 @@ const countries = readJson(pkg('world-countries', 'countries.json'))
     landlocked: c.landlocked,
     independent: c.independent ?? null,
     unMember: c.unMember,
+    ...CORRECTIONS[c.cca2],
     _source: c,
   }))
   .sort((a, b) => (a.code < b.code ? -1 : 1));

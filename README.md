@@ -49,6 +49,9 @@ Make corrections in `build.mjs`, because the build overwrites its outputs.
 
 ## Known limitations
 
+- The data covers present-day countries only, not former ones such as
+  Yugoslavia. `countries.json` is based on a release from February 2025, with
+  later corrections listed in `CORRECTIONS` in `build.mjs`.
 - Each shape uses its own projection and scale. Shapes cannot be compared by
   size or joined into a world map. Use `world.svg` for that.
 - Shapes include remote islands. Widely scattered countries, such as Kiribati
