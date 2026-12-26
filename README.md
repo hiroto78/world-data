@@ -17,7 +17,9 @@ stored locally so that nothing depends on an external service at runtime.
 in `countries.json`. Kosovo uses the unofficial code `xk`.
 
 English names are in `name` and `officialName`, Japanese names in `nameJa` and
-`officialNameJa`.
+`officialNameJa`. For young children, `nameKana` has the common Japanese name
+without kanji: katakana, with hiragana in place of kanji (`にほん`,
+`みなみアフリカ`).
 
 Use `independent` or `unMember` to leave out territories.
 

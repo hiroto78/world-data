@@ -11,6 +11,9 @@ assert.equal(new Set(expected).size, 250);
 assert.equal(countries.filter((c) => c.unMember).length, 193);
 for (const c of countries) assert.ok(c.name && c.officialName && c.alpha3, c.code);
 for (const c of countries) assert.ok(c.nameJa && c.officialNameJa, `${c.code}: Japanese name`);
+// Hiragana, katakana, the long vowel mark and the middle dot only.
+for (const c of countries) assert.match(c.nameKana, /^[ぁ-ゖァ-ヺー・]+$/, c.code);
+assert.equal(new Set(countries.map((c) => c.nameKana)).size, 250);
 for (const dir of ['flags', 'shapes']) {
   assert.deepEqual(fs.readdirSync(path.join(root, dir)).sort(), expected);
   for (const file of expected) {

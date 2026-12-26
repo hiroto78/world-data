@@ -184,6 +184,58 @@ const CORRECTIONS = {
   VA: { unMember: false }, // observer state, not a member
 };
 
+// Kana spellings of the Japanese names that contain kanji or Latin letters.
+// Kanji become hiragana. All other names are already in katakana.
+const KANA_NAMES = {
+  AE: 'アラブしゅちょうこくれんぽう',
+  AQ: 'なんきょくたいりく',
+  AS: 'アメリカりょうサモア',
+  BL: 'サン・バルテルミーとう',
+  BQ: 'ボネール・シントユースタティウス・サバ',
+  BV: 'ブーベとう',
+  CC: 'ココスしょとう',
+  CD: 'コンゴみんしゅきょうわこく',
+  CF: 'ちゅうおうアフリカ',
+  CG: 'コンゴきょうわこく',
+  CK: 'クックしょとう',
+  CN: 'ちゅうごく',
+  CX: 'クリスマスとう',
+  DM: 'ドミニカこく',
+  DO: 'ドミニカきょうわこく',
+  EH: 'にしサハラ',
+  FK: 'フォークランドしょとう',
+  FO: 'フェローしょとう',
+  GF: 'フランスりょうギアナ',
+  GQ: 'せきどうギニア',
+  GS: 'サウスジョージア・サウスサンドウィッチしょとう',
+  HK: 'ほんこん',
+  HM: 'ハードとうとマクドナルドしょとう',
+  IM: 'マンとう',
+  IO: 'イギリスりょうインドようちいき',
+  JP: 'にほん',
+  KP: 'きたちょうせん',
+  KR: 'かんこく',
+  KY: 'ケイマンしょとう',
+  MH: 'マーシャルしょとう',
+  MK: 'きたマケドニア',
+  MP: 'きたマリアナしょとう',
+  NF: 'ノーフォークとう',
+  PF: 'フランスりょうポリネシア',
+  PM: 'サンピエールとうおよびミクロンとう',
+  PN: 'ピトケアンしょとう',
+  SB: 'ソロモンしょとう',
+  SJ: 'スヴァールバルしょとうおよびヤンマイエンとう',
+  SS: 'みなみスーダン',
+  TC: 'タークス・カイコスしょとう',
+  TF: 'フランスりょうなんぽう・なんきょくちいき',
+  TL: 'ひがしティモール',
+  TW: 'たいわん',
+  UM: 'がっしゅうこくりょうゆうしょうりとう',
+  VG: 'イギリスりょうヴァージンしょとう',
+  VI: 'アメリカりょうヴァージンしょとう',
+  ZA: 'みなみアフリカ',
+};
+
 for (const dir of ['flags', 'shapes', 'LICENSES']) {
   fs.rmSync(out(dir), { recursive: true, force: true });
   fs.mkdirSync(out(dir));
@@ -199,6 +251,8 @@ const countries = readJson(pkg('world-countries', 'countries.json'))
     officialName: c.name.official,
     nameJa: c.translations.jpn.common,
     officialNameJa: c.translations.jpn.official,
+    nameKana:
+      KANA_NAMES[c.cca2] ?? CORRECTIONS[c.cca2]?.nameJa ?? c.translations.jpn.common,
     capital: c.capital ?? [],
     region: c.region,
     subregion: c.subregion,
