@@ -1,8 +1,8 @@
 // Regenerates countries.json, world.svg, flags/, shapes/ and LICENSES/ from
-// the pinned npm packages. Put manual corrections in this file: outputs are overwritten.
+// pinned npm packages and Natural Earth files. Put manual corrections in this file: outputs are overwritten.
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import { feature } from 'topojson-client';
 
 const root = import.meta.dirname;
 const pkg = (...p) => path.join(root, 'node_modules', ...p);
@@ -160,16 +160,70 @@ function worldSvg(items) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WORLD_WIDTH} ${height}" fill="#d5d9de" fill-rule="evenodd" stroke="#fff" stroke-width="0.5" stroke-linejoin="round">\n${[...areas, ...dots].join('\n')}\n</svg>\n`;
 }
 
-const naturalEarth = readJson(pkg('world-atlas', 'countries-10m.json'));
-const kosovo = feature(naturalEarth, naturalEarth.objects.countries).features.find(
-  (f) => f.properties.name === 'Kosovo',
+// Natural Earth is not on npm, so its files are downloaded once and verified.
+const NATURAL_EARTH =
+  'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/';
+async function download(file, sha256) {
+  const cached = out('.cache', path.basename(file));
+  if (!fs.existsSync(cached)) {
+    const response = await fetch(NATURAL_EARTH + file);
+    if (!response.ok) throw new Error(`${file}: HTTP ${response.status}`);
+    fs.mkdirSync(out('.cache'), { recursive: true });
+    fs.writeFileSync(cached, Buffer.from(await response.arrayBuffer()));
+  }
+  const actual = createHash('sha256').update(fs.readFileSync(cached)).digest('hex');
+  if (actual !== sha256) throw new Error(`Checksum mismatch: ${cached}`);
+  return cached;
+}
+
+// Several features can share a code (Brazil and Brazilian Island), so merge them.
+function byCode(file) {
+  const result = new Map();
+  for (const { properties, geometry } of readJson(file).features) {
+    const code = properties.ISO_A2_EH;
+    const polygons =
+      geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
+    if (!result.has(code)) result.set(code, { type: 'MultiPolygon', coordinates: [] });
+    result.get(code).coordinates.push(...polygons);
+  }
+  return result;
+}
+
+const japanView = byCode(
+  await download(
+    'geojson/ne_10m_admin_0_countries_jpn.geojson',
+    '11bc047064a5cf2db03efc2aece341e657df2dd59ad715a8221cc1575697df1b',
+  ),
+);
+const isoView = byCode(
+  await download(
+    'geojson/ne_10m_admin_0_countries_iso.geojson',
+    '60eb10aa951f5872507c9436937508b09be4b43dc9fa7aad7644f23ef12e1cad',
+  ),
+);
+// Clipperton Island, off Mexico, would shrink the shape of France to a speck.
+const france = isoView.get('FR');
+france.coordinates = france.coordinates.filter(([outer]) => outer[0][0] > -100);
+
+const naturalEarthLicense = await download(
+  'LICENSE.md',
+  '2631b5b39b6d1acc56de75235109b5af2dbb4b0ac5a127b6f06185977247fd4b',
 );
 
-function geometryFor(country) {
-  // world-countries ships an empty outline for Kosovo.
-  if (country.cca2 === 'XK') return kosovo.geometry;
-  const file = `${country.cca3.toLowerCase()}.geo.json`;
-  return readJson(pkg('world-countries', 'data', file)).features[0].geometry;
+// The Japan view merges overseas territories into their parent countries. The
+// ISO view separates them, so use it for both sides of each split.
+const ISO_VIEW_CODES = new Set([
+  ...['FR', 'GF', 'GP', 'MQ', 'RE', 'YT'],
+  ...['NO', 'BV', 'SJ'],
+  ...['NL', 'BQ'],
+  ...['NZ', 'TK'],
+  ...['CC', 'CX'],
+]);
+
+function geometryFor({ cca2 }) {
+  const geometry = (ISO_VIEW_CODES.has(cca2) ? isoView : japanView).get(cca2);
+  if (!geometry) throw new Error(`No outline: ${cca2}`);
+  return geometry;
 }
 
 // Fixes for errors or outdated values in world-countries 5.1.0.
@@ -285,7 +339,8 @@ fs.writeFileSync(
     countries.map((c) => ({ code: c.code, name: c.name, geometry: geometryFor(c._source) })),
   ),
 );
-for (const name of ['world-countries', 'flag-icons', 'world-atlas']) {
+fs.copyFileSync(naturalEarthLicense, out('LICENSES', 'natural-earth.txt'));
+for (const name of ['world-countries', 'flag-icons']) {
   fs.copyFileSync(pkg(name, 'LICENSE'), out('LICENSES', `${name}.txt`));
 }
 console.log(`Built ${countries.length} countries`);

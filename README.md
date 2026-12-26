@@ -63,19 +63,21 @@ Make corrections in `build.mjs`, because the build overwrites its outputs.
   (`ki`) and the U.S. Minor Outlying Islands (`um`), are almost invisible at
   small sizes.
 - Very small countries have coarse outlines. Vatican City is a triangle.
-- Disputed borders follow the sources and are not a political statement.
+- Borders follow Natural Earth's Japan point of view: for example, the Northern
+  Territories are part of Japan and Crimea is part of Ukraine. The Golan
+  Heights, Abyei and a few other small areas belong to no country and are left blank.
+  This is a choice of data source, not a political statement.
 
 ## Sources and licenses
 
-Retrieved on 2026-12-26.
+Retrieved on 2026-12-26. Each part of this repository has its own license.
 
 | Data | Source | License |
 |---|---|---|
-| `countries.json` | [world-countries](https://github.com/mledoze/countries) 5.1.0 | ODbL 1.0 |
+| `countries.json` | [world-countries](https://github.com/mledoze/countries) 5.1.0, modified | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | `flags/` | [flag-icons](https://github.com/lipis/flag-icons) 7.10.0 | MIT |
-| `shapes/` and `world.svg`, except `xk` | GeoJSON in world-countries 5.1.0, originally from [Thematic Mapping World Borders](http://thematicmapping.org/downloads/world_borders.php) | ODbL 1.0; the original is CC BY-SA |
-| `xk` in `shapes/` and `world.svg` | [world-atlas](https://github.com/topojson/world-atlas) 2.0.2, from [Natural Earth](https://www.naturalearthdata.com/) | ISC; the original is public domain |
+| `shapes/`, `world.svg` | [Natural Earth](https://www.naturalearthdata.com/) 5.1.2, converted to SVG | Public domain |
 
-`countries.json`, `shapes/` and `world.svg` are modified from their sources: fields were
-selected and renamed, and outlines were projected and converted to SVG.
-Before publishing them, credit the sources and check the share-alike terms.
+`countries.json` is made available under the Open Database License. If you
+publish a modified version of it, you must credit the source and use the same
+license.
